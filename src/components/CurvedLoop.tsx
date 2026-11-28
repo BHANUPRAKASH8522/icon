@@ -27,6 +27,7 @@ interface CurvedLoopProps {
   edgeFade?: number;
   shape?: CurvedLoopShape;
   fontSize?: number;
+  mobileFontSize?: number;
   fontWeight?: number | string;
   letterSpacing?: number;
   outline?: boolean;
@@ -136,6 +137,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   edgeFade = 0,
   shape = 'arc',
   fontSize = 96,
+  mobileFontSize,
   fontWeight = 700,
   letterSpacing = 0,
   outline = false,
@@ -178,8 +180,17 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     cy: 0
   });
 
+  const [isMobile, setIsMobile] = useState(false);
+  useEffect(() => {
+    const check = () => setIsMobile(typeof window !== 'undefined' && window.innerWidth < 640);
+    check();
+    window.addEventListener('resize', check);
+    return () => window.removeEventListener('resize', check);
+  }, []);
+
+  const activeFontSize = isMobile && mobileFontSize ? mobileFontSize : fontSize;
   const ring = shape === 'circle';
-  const geometry = getGeometry(shape, curveAmount, fontSize, spacing);
+  const geometry = getGeometry(shape, curveAmount, activeFontSize, spacing);
   const ready = spacing > 0;
   const copies = ready ? (ring ? geometry.repeats + 1 : Math.ceil((pathLength || 1800) / spacing) + 2) : 1;
   const mask = edgeMask(edgeFade, geometry.span);
@@ -225,7 +236,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
       fonts?.removeEventListener?.('loadingdone', measure);
       observer?.disconnect();
     };
-  }, [text, className, fontSize, fontWeight, letterSpacing]);
+  }, [text, className, activeFontSize, fontWeight, letterSpacing]);
 
   useIsomorphicLayoutEffect(() => {
     if (pathRef.current) setPathLength(pathRef.current.getTotalLength());
@@ -389,10 +400,10 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     >
       <svg
         ref={svgRef}
-        className="select-none w-full overflow-visible block aspect-[100/12] uppercase leading-none fill-current"
+        className="select-none w-[125%] -ml-[12.5%] sm:w-full sm:ml-0 overflow-visible block aspect-[100/15] sm:aspect-[100/12] uppercase leading-none fill-current"
         viewBox={geometry.viewBox}
         style={{
-          fontSize,
+          fontSize: activeFontSize,
           fontWeight,
           letterSpacing,
           ...(ring ? { width: `${(geometry.span * 100).toFixed(3)}%`, aspectRatio: '1' } : null)
@@ -435,7 +446,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
               className={className}
               fill="none"
               stroke={color}
-              strokeWidth={fontSize * 0.05}
+              strokeWidth={activeFontSize * 0.05}
               strokeLinejoin="round"
               mask={`url(#${maskId})`}
             >

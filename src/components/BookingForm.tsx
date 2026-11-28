@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Send, AlertCircle, CheckCircle, ArrowRight } from 'lucide-react';
+import { MessageCircle, AlertCircle, CheckCircle, ArrowRight } from 'lucide-react';
 import { BookingFormData } from '../types';
 import { buildWhatsAppBookingUrl } from '../utils/whatsapp';
 import { SITE_CONFIG } from '../config/site';
@@ -314,18 +314,20 @@ export const BookingForm: React.FC<BookingFormProps> = ({
           <button
             type="submit"
             disabled={isSubmitting}
-            className="w-full extruded-badge-ig disabled:opacity-75 text-white font-heading font-black text-xs uppercase tracking-wider py-3 sm:py-3.5 rounded-md flex items-center justify-center gap-2 cursor-pointer shadow-md hover:scale-[1.01] active:scale-[0.99] transition-all"
+            className="w-full extruded-badge-ig disabled:opacity-75 text-white font-heading font-black py-3 sm:py-3.5 px-4 rounded-md flex items-center justify-center cursor-pointer shadow-md hover:scale-[1.01] active:scale-[0.99] transition-all"
           >
             {isSubmitting ? (
-              <span className="flex items-center gap-2">
-                <span className="w-3.5 h-3.5 rounded-full border-2 border-white border-t-transparent animate-spin" />
+              <span className="flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                <span className="w-3.5 h-3.5 rounded-full border-2 border-white border-t-transparent animate-spin shrink-0" />
                 <span>Recording to Google Sheet CRM...</span>
               </span>
             ) : (
-              <>
-                <Send className="w-3.5 h-3.5" />
-                <span>Submit Enquiry &amp; Connect on WhatsApp</span>
-              </>
+              <div className="flex items-center justify-center gap-2 text-center max-w-full">
+                <MessageCircle className="w-4 h-4 fill-white shrink-0" />
+                <span className="text-[11px] sm:text-xs uppercase tracking-wider">
+                  Submit Enquiry &amp; Connect on WhatsApp
+                </span>
+              </div>
             )}
           </button>
         </form>

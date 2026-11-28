@@ -11,7 +11,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Instant on-site edit · 100% Mobile Shot',
     thumbnailUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800&auto=format&fit=crop',
-    videoUrl: '/Icon Talks Intro.mp4',
+    videoUrl: '/IMG_2453.MOV',
     isClientDelivered: true
   },
   {
@@ -24,7 +24,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Cinematic mobile edit with color grading',
     thumbnailUrl: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=800&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-party-crowd-enjoying-a-nightclub-dj-show-43405-large.mp4',
+    videoUrl: '/copy_57C46FE1-890C-47DC-A549-A8E4701F04E9.mov',
     isClientDelivered: true
   },
   {
@@ -37,7 +37,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Snappy beat-matched vertical 9:16 mobile framing',
     thumbnailUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-smiling-and-celebrating-their-wedding-41315-large.mp4',
+    videoUrl: '/copy_4BFFAE63-3A67-440C-88DE-711A353BDA22.mov',
     isClientDelivered: true
   },
   {

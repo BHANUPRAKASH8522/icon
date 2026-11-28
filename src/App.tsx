@@ -41,6 +41,14 @@ export const App: React.FC = () => {
     return () => clearTimeout(timer);
   }, []);
 
+  // Auto pop-open the connect card for mobile visitors after 2s
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsStickerHovered(true);
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, []);
+
   // Sync hash routing so #about, #pricing, #contact, #collab switch to dedicated tabs
   useEffect(() => {
     const syncWithHash = () => {
@@ -109,23 +117,6 @@ export const App: React.FC = () => {
   // Open project video modal
   const handleSelectProject = (project: PortfolioItem) => {
     setSelectedProject(project);
-    setIsVideoModalOpen(true);
-  };
-
-  // Open Showreel video modal
-  const handleOpenShowreel = () => {
-    setSelectedProject({
-      id: 'showreel-2026',
-      title: `${SITE_CONFIG.brandName} Official 2026 Showreel`,
-      client: 'Icon_Talks Master Reel',
-      category: 'Events',
-      duration: SITE_CONFIG.showreel.duration,
-      deliveryTime: 'Directors Cut 4K',
-      thumbnailUrl: SITE_CONFIG.showreel.posterUrl,
-      videoUrl: SITE_CONFIG.showreel.videoUrl,
-      aspectRatio: 'widescreen',
-      highlight: 'Every frame tells a story. Shot 100% on flagship mobile sensors.'
-    });
     setIsVideoModalOpen(true);
   };
 
@@ -233,11 +224,10 @@ export const App: React.FC = () => {
             {/* 2. Cinematic Hero Section */}
             <Hero
               onOpenBooking={() => handleOpenBooking()}
-              onOpenShowreel={handleOpenShowreel}
             />
 
             {/* CurvedLoop Marquee — same reels texture, minimal gap strip */}
-            <section id="loop-banner" className="relative overflow-hidden bg-[#FAF7F2] reels-textured-bg h-auto leading-none py-1 sm:py-2">
+            <section id="loop-banner" className="relative overflow-hidden bg-[#FAF7F2] reels-textured-bg h-auto leading-none py-2 sm:py-2.5">
               <CurvedLoop
                 marqueeText="SHOT ON MOBILE ✦ COVERING ANDHRA PRADESH & TELANGANA ✦ INSTANT SAME-DAY EDITS ✦ 4K CINEMATIC REELS ✦ MEMORIES DELIVERED INSTANTLY ✦"
                 shape="wave"
@@ -245,6 +235,7 @@ export const App: React.FC = () => {
                 curveAmount={36}
                 direction="left"
                 fontSize={86}
+                mobileFontSize={118}
                 fontWeight={900}
                 letterSpacing={1}
                 separator="✦"
@@ -352,61 +343,84 @@ export const App: React.FC = () => {
         </div>
       )}
 
-      {/* Mobile Floating WhatsApp Action Button */}
-      <a
-        href={buildDirectWhatsAppChatUrl()}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="fixed bottom-5 right-4 z-40 sm:hidden w-11 h-11 rounded-full ig-gradient text-white flex items-center justify-center shadow-lg ig-glow active:scale-95 transition-transform"
-        aria-label="Chat on WhatsApp"
-      >
-        <MessageCircle className="w-5 h-5 fill-white" />
-      </a>
-
-      {/* Vlogger Creator Sticker — fixed right side (tablet and desktop only) */}
+      {/* Creator Connect Sticker & Popup (Both Mobile & Desktop) */}
       <div
-        className="hidden sm:block fixed bottom-20 right-2 z-40 select-none cursor-pointer group"
+        className="fixed bottom-2 sm:bottom-16 right-2 sm:right-4 z-40 select-none cursor-pointer group"
         onMouseEnter={() => setIsStickerHovered(true)}
         onMouseLeave={() => setIsStickerHovered(false)}
+        onClick={() => setIsStickerHovered((prev) => !prev)}
       >
-        {/* Hover Popup — floats fully above the PNG */}
+        {/* Speech Bubble Card — floats above the creator PNG, matching requested style */}
         <div
-          className={`absolute bottom-full mb-3 right-0 w-48 sm:w-56 transition-all duration-300 ${
+          className={`absolute bottom-full mb-2 sm:mb-3 right-0 w-52 sm:w-60 transition-all duration-300 ${
             isStickerHovered ? 'opacity-100 translate-y-0 pointer-events-auto' : 'opacity-0 translate-y-3 pointer-events-none'
           }`}
         >
-          <div className="bg-white rounded-lg shadow-[0_8px_32px_rgba(26,24,23,0.22)] border border-[#E8E1D7] p-3.5 relative">
-            <p className="text-[11px] font-mono font-bold text-[#1A1817] uppercase tracking-wider mb-3 pb-2.5 border-b border-[#E8E1D7]">
-              👋 Hey! Let's Connect
-            </p>
-            {/* WhatsApp CTA */}
+          <div className="bg-white rounded-xl sm:rounded-2xl shadow-[0_12px_40px_rgba(26,24,23,0.25)] border border-[#E8E1D7] p-3.5 sm:p-4 relative">
+            {/* Header: 👋 HEY! LET'S CONNECT */}
+            <div className="flex items-center justify-between mb-3 pb-2 border-b border-[#E8E1D7]/80">
+              <p className="text-[11px] sm:text-xs font-heading font-black text-[#1A1817] uppercase tracking-wider flex items-center gap-1.5">
+                <span>👋</span>
+                <span>HEY! LET'S CONNECT</span>
+              </p>
+              {/* Mobile dismiss button */}
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setIsStickerHovered(false);
+                }}
+                className="sm:hidden text-[#6E6862] hover:text-[#1A1817] p-0.5 rounded-full hover:bg-[#FAF7F2] transition-colors"
+                aria-label="Close"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            </div>
+
+            {/* Gradient Button: 💬 Chat on WhatsApp */}
             <a
               href={buildDirectWhatsAppChatUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 w-full ig-gradient text-white text-xs font-bold px-3 py-2.5 rounded-md mb-2 hover:opacity-90 transition-opacity"
+              onClick={(e) => e.stopPropagation()}
+              className="flex items-center justify-center gap-2 w-full ig-gradient text-white text-xs sm:text-sm font-bold py-2.5 px-3 rounded-lg sm:rounded-xl mb-2 hover:opacity-95 active:scale-95 transition-all shadow-sm"
             >
-              <MessageCircle className="w-3.5 h-3.5 fill-white shrink-0" />
-              Chat on WhatsApp
+              <MessageCircle className="w-4 h-4 fill-white shrink-0" />
+              <span>Chat on WhatsApp</span>
             </a>
-            {/* Book Now CTA */}
+
+            {/* Solid Dark Button: 🎬 Book Now */}
             <button
-              onClick={() => handleOpenBooking()}
-              className="flex items-center justify-center gap-2 w-full bg-[#1A1817] text-white text-xs font-bold px-3 py-2.5 rounded-md hover:bg-[#333] transition-colors cursor-pointer"
+              onClick={(e) => {
+                e.stopPropagation();
+                setIsStickerHovered(false);
+                handleOpenBooking();
+              }}
+              className="flex items-center justify-center gap-2 w-full bg-[#1A1817] text-white text-xs sm:text-sm font-bold py-2.5 px-3 rounded-lg sm:rounded-xl hover:bg-black active:scale-95 transition-all cursor-pointer shadow-sm"
             >
-              🎬 Book Now
+              <span>🎬</span>
+              <span>Book Now</span>
             </button>
-            {/* Tail triangle pointing down */}
-            <div className="absolute -bottom-[7px] right-10 w-3.5 h-3.5 bg-white border-r border-b border-[#E8E1D7] rotate-45" />
+
+            {/* Speech bubble tail pointer pointing right at creator sticker */}
+            <div className="absolute -bottom-[7px] right-8 sm:right-12 w-3.5 h-3.5 bg-white border-r border-b border-[#E8E1D7] rotate-45" />
           </div>
         </div>
 
-        {/* Vlogger PNG */}
-        <img
-          src="/Vlogging Creator Sticker Cutout.png"
-          alt="Icon Talks Vlogger"
-          className="w-28 md:w-36 lg:w-44 h-auto object-contain drop-shadow-[0_8px_24px_rgba(26,24,23,0.18)] transition-transform duration-300 group-hover:scale-105"
-        />
+        {/* Creator Mascot Cutout */}
+        <div className="relative">
+          <img
+            src="/Vlogging Creator Sticker Cutout.png"
+            alt="Icon Talks Creator"
+            className="w-24 sm:w-32 md:w-40 lg:w-48 h-auto object-contain drop-shadow-[0_8px_24px_rgba(26,24,23,0.22)] transition-transform duration-300 group-hover:scale-105 active:scale-95"
+          />
+          {/* Subtle pulse badge on mobile when bubble is minimized */}
+          {!isStickerHovered && (
+            <span className="sm:hidden absolute top-1 right-2 flex h-3 w-3">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E1306C] opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-3 w-3 bg-[#E1306C] border-2 border-white"></span>
+            </span>
+          )}
+        </div>
       </div>
 
     </div>
