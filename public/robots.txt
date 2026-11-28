@@ -1,0 +1,34 @@
+# ========================================================
+# Robots.txt for Icon_Talks (https://www.icontalks.in)
+# Designed for Maximum SEO, AEO & GEO Search Engine Indexing
+# ========================================================
+
+User-agent: *
+Allow: /
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+
+# Bing Search
+User-agent: Bingbot
+Allow: /
+
+# AI & Answer Engines (AEO / GEO Optimization)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# XML Sitemap Link
+Sitemap: https://www.icontalks.in/sitemap.xml
