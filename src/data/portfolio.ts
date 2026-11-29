@@ -2,45 +2,6 @@ import { PortfolioItem } from '../types';
 
 export const PORTFOLIO_DATA: PortfolioItem[] = [
   {
-    id: 'client-delivered-1',
-    title: 'Wedding Moments & Emotional Vows',
-    client: 'Client Delivered Shoot',
-    category: 'Weddings',
-    duration: '0:48',
-    deliveryTime: 'Delivered in 45 Mins',
-    aspectRatio: 'vertical',
-    highlight: 'Instant on-site edit · 100% Mobile Shot',
-    thumbnailUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800&auto=format&fit=crop',
-    videoUrl: '/IMG_2453.MOV',
-    isClientDelivered: true
-  },
-  {
-    id: 'client-delivered-2',
-    title: 'High-Energy Celebration & Party Reel',
-    client: 'Client Delivered Shoot',
-    category: 'Events',
-    duration: '0:35',
-    deliveryTime: 'Delivered in 30 Mins',
-    aspectRatio: 'vertical',
-    highlight: 'Cinematic mobile edit with color grading',
-    thumbnailUrl: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=800&auto=format&fit=crop',
-    videoUrl: '/copy_57C46FE1-890C-47DC-A549-A8E4701F04E9.mov',
-    isClientDelivered: true
-  },
-  {
-    id: 'client-delivered-3',
-    title: 'Vibrant Occasion & Candid Reel',
-    client: 'Client Delivered Shoot',
-    category: 'Reels',
-    duration: '0:42',
-    deliveryTime: 'Delivered Same Day',
-    aspectRatio: 'vertical',
-    highlight: 'Snappy beat-matched vertical 9:16 mobile framing',
-    thumbnailUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop',
-    videoUrl: '/copy_4BFFAE63-3A67-440C-88DE-711A353BDA22.mov',
-    isClientDelivered: true
-  },
-  {
     id: 'port-1',
     title: 'Aarav & Meera Wedding Vows',
     client: 'Aarav & Meera',
