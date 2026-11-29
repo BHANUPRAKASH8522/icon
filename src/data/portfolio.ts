@@ -11,7 +11,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Instant Sangeet Reel for Instagram',
     thumbnailUrl: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=800&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-smiling-and-celebrating-their-wedding-41315-large.mp4'
+    videoUrl: '/Video-88612.mp4'
   },
   {
     id: 'port-2',
@@ -23,7 +23,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'widescreen',
     highlight: 'High-octane concert recap',
     thumbnailUrl: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-party-crowd-enjoying-a-nightclub-dj-show-43405-large.mp4'
+    videoUrl: '/Video-36685.mp4'
   },
   {
     id: 'port-3',
@@ -35,7 +35,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Cake cutting reel posted before guests left',
     thumbnailUrl: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=800&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-friends-celebrating-a-birthday-party-41440-large.mp4'
+    videoUrl: '/Video-48005.mp4'
   },
   {
     id: 'port-4',
@@ -47,7 +47,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'widescreen',
     highlight: 'Keynote & networking highlights',
     thumbnailUrl: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1200&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-people-celebrating-at-a-party-with-sparklers-41447-large.mp4'
+    videoUrl: '/Video-87577.mp4'
   },
   {
     id: 'port-5',
@@ -59,7 +59,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Snappy pacing & beat-matched cuts',
     thumbnailUrl: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=800&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-hands-holding-and-showing-a-smartphone-with-a-green-screen-40742-large.mp4'
+    videoUrl: '/Video-18852.mp4'
   },
   {
     id: 'port-6',
@@ -71,7 +71,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'widescreen',
     highlight: 'Golden hour drone-style mobile angles',
     thumbnailUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-smiling-and-celebrating-their-wedding-41315-large.mp4'
+    videoUrl: '/Video-78322.mp4'
   },
   {
     id: 'port-7',
@@ -83,7 +83,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Sensory macro mobile cinematography',
     thumbnailUrl: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-hands-holding-and-showing-a-smartphone-with-a-green-screen-40742-large.mp4'
+    videoUrl: '/Video-3657.mp4'
   },
   {
     id: 'port-8',
@@ -95,7 +95,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'vertical',
     highlight: 'Playful cuts & warm family memories',
     thumbnailUrl: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=800&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-friends-celebrating-a-birthday-party-41440-large.mp4'
+    videoUrl: '/Video-63350.mp4'
   },
   {
     id: 'port-9',
@@ -107,6 +107,6 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     aspectRatio: 'widescreen',
     highlight: 'Arena light flashes & trophy moment',
     thumbnailUrl: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop',
-    videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-party-crowd-enjoying-a-nightclub-dj-show-43405-large.mp4'
+    videoUrl: '/Video-23884.mp4'
   }
 ];

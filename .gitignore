@@ -11,7 +11,6 @@ dist-ssr
 # Large raw camera footage
 *.mov
 *.MOV
-Video-*.mp4
 
 # Environment variables
 .env
