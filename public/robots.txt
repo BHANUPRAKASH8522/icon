@@ -30,5 +30,6 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-# XML Sitemap Link
+# XML Sitemap Links
 Sitemap: https://www.icontalks.in/sitemap.xml
+Sitemap: https://www.icontalks.in/pages.xml

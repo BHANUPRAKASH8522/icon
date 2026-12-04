@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  <!-- Primary Home Page (Focus: Andhra Pradesh & Telangana) -->
+  <url>
+    <loc>https://www.icontalks.in/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Hero Section -->
+  <url>
+    <loc>https://www.icontalks.in/#hero</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- About Us Page (Story, Crew & Studio Pillars) -->
+  <url>
+    <loc>https://www.icontalks.in/#about</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Pricing & Packages Page (₹1,999 Silver & ₹2,499 Gold) -->
+  <url>
+    <loc>https://www.icontalks.in/#pricing</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Contact & Studio Booking Desk Page -->
+  <url>
+    <loc>https://www.icontalks.in/#contact</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Creator & Brand Collaboration Page -->
+  <url>
+    <loc>https://www.icontalks.in/#collab</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Core Services Section -->
+  <url>
+    <loc>https://www.icontalks.in/#services</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <!-- How It Works (Process Section) -->
+  <url>
+    <loc>https://www.icontalks.in/#how-it-works</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Made To Be Remembered (Portfolio & Reels Section) -->
+  <url>
+    <loc>https://www.icontalks.in/#portfolio</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <!-- Instant Editing Experience Section -->
+  <url>
+    <loc>https://www.icontalks.in/#instant-edit</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Occasions We Cover Section -->
+  <url>
+    <loc>https://www.icontalks.in/#occasions</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Client Testimonials Section -->
+  <url>
+    <loc>https://www.icontalks.in/#testimonials</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- Terms & Conditions of Service -->
+  <url>
+    <loc>https://www.icontalks.in/#terms</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://www.icontalks.in/#privacy</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+</urlset>
