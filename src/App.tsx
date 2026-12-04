@@ -22,6 +22,7 @@ import { MessageCircle, X } from 'lucide-react';
 import { buildDirectWhatsAppChatUrl } from './utils/whatsapp';
 import { SITE_CONFIG } from './config/site';
 import { LegalModal, LegalTab } from './components/LegalModal';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 export const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'home' | 'about' | 'pricing' | 'contact' | 'collab'>('home');
@@ -423,6 +424,7 @@ export const App: React.FC = () => {
         </div>
       </div>
 
+      <SpeedInsights />
     </div>
   );
 };
