@@ -131,7 +131,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
           LOCK YOUR <span className="ig-text-gradient">EVENT DATE.</span>
         </h3>
         <p className="text-xs text-[#6E6862] mt-0.5 font-normal leading-relaxed">
-          Submits directly to our Studio Google Sheet CRM &amp; connects you on WhatsApp.
+          Submit your event details &amp; connect with our team on WhatsApp.
         </p>
       </div>
 
@@ -143,14 +143,14 @@ export const BookingForm: React.FC<BookingFormProps> = ({
 
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 font-mono text-[10px] font-bold uppercase tracking-wider mb-2">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse" />
-            Saved to Google Sheet CRM
+            Submitted
           </span>
 
           <h4 className="font-heading font-black text-lg text-[#1A1817] mb-1.5 uppercase">
             Opening WhatsApp Chat...
           </h4>
           <p className="text-xs text-[#6E6862] max-w-sm font-normal mb-4">
-            Your booking has been recorded in our studio database. Tap "Send" in WhatsApp to confirm shoot dates with our team.
+            Your booking enquiry is submitted. Tap "Send" in WhatsApp to confirm shoot dates with our team.
           </p>
           <a
             href={buildWhatsAppBookingUrl(formData)}
@@ -318,7 +318,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             {isSubmitting ? (
               <span className="flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
                 <span className="w-3.5 h-3.5 rounded-full border-2 border-white border-t-transparent animate-spin shrink-0" />
-                <span>Recording to Google Sheet CRM...</span>
+                <span>Submitting...</span>
               </span>
             ) : (
               <div className="flex items-center justify-center gap-2 text-center max-w-full">
