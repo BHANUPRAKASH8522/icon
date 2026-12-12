@@ -14,8 +14,8 @@ export const CTA: React.FC<CTAProps> = () => {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Section Heading with Single Line Title & Subtitle */}
-        <div className="text-center max-w-5xl mx-auto mb-4 sm:mb-10">
-          <h2 className="font-heading font-black text-2xl sm:text-3xl md:text-4xl lg:text-[42px] text-[#1A1817] tracking-tight uppercase mb-2 leading-tight max-w-4xl mx-auto">
+        <div className="text-center max-w-none mx-auto mb-4 sm:mb-10">
+          <h2 className="font-heading font-black text-[clamp(12px,2.8vw,40px)] text-[#1A1817] tracking-tight uppercase mb-2 leading-tight whitespace-nowrap">
             YOUR NEXT BIG MOMENT DESERVES AN ICONIC REEL.
           </h2>
           <p className="text-xs sm:text-sm md:text-base text-[#6E6862] font-normal leading-relaxed max-w-none sm:whitespace-nowrap text-center">

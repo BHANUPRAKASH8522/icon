@@ -62,18 +62,6 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     videoUrl: '/Video-18852.mp4'
   },
   {
-    id: 'port-6',
-    title: 'Kabir & Tanya Sunset Engagement',
-    client: 'Kabir & Tanya',
-    category: 'Weddings',
-    duration: '1:05',
-    deliveryTime: 'Delivered in 1 Hour',
-    aspectRatio: 'widescreen',
-    highlight: 'Golden hour drone-style mobile angles',
-    thumbnailUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop',
-    videoUrl: '/Video-78322.mp4'
-  },
-  {
     id: 'port-7',
     title: 'Urban Caffeine Coffee Bar Launch',
     client: 'Roast Studio',

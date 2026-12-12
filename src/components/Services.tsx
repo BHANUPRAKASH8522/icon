@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, Check, Clock } from 'lucide-react';
+import { Check, Clock } from 'lucide-react';
 import { SERVICES_DATA } from '../data/services';
 
 interface ServicesProps {
@@ -63,7 +63,6 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
           className="w-full mt-1 py-1 sm:py-1.5 lg:py-2 px-1 sm:px-2 bg-[#FAF7F2] hover:ig-gradient text-[#1A1817] hover:text-white font-bold text-[8px] sm:text-[9px] lg:text-[10px] uppercase tracking-wider rounded-xs sm:rounded-md flex items-center justify-center gap-0.5 sm:gap-1 transition-all duration-200 border border-[#E8E1D7] group-hover:border-transparent cursor-pointer group-hover:ig-glow"
         >
           <span>Book</span>
-          <ArrowUpRight className="w-2 h-2 sm:w-2.5 sm:h-2.5" />
         </button>
       </div>
     </div>

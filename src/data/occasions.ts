@@ -5,14 +5,14 @@ export const OCCASIONS_DATA: OccasionItem[] = [
     id: 'weddings',
     title: 'Weddings & Engagements',
     subtitle: 'From haldi chaos to emotional pheras, delivered before the reception.',
-    imageUrl: 'https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=900&auto=format&fit=crop',
+    imageUrl: '/IMG_7296.PNG',
     tag: 'Same-Day Reel'
   },
   {
     id: 'birthdays',
     title: 'Birthdays & Milestones',
     subtitle: 'Celebrate without worrying about taking videos. We deliver your birthday reel instantly.',
-    imageUrl: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=900&auto=format&fit=crop',
+    imageUrl: '/IMG_5168.PNG',
     tag: '30-Min Edit'
   },
   {
@@ -33,7 +33,7 @@ export const OCCASIONS_DATA: OccasionItem[] = [
     id: 'pre-wedding',
     title: 'Pre-Wedding & Couple Shoots',
     subtitle: 'Intimate, cinematic storytelling using natural light and creative angles.',
-    imageUrl: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=900&auto=format&fit=crop',
+    imageUrl: '/IMG_6992.PNG',
     tag: 'Cinematic Log'
   },
   {
@@ -54,7 +54,7 @@ export const OCCASIONS_DATA: OccasionItem[] = [
     id: 'anniversaries',
     title: 'Anniversaries & Family Galas',
     subtitle: 'Timeless moments with the people who matter most, delivered on the day.',
-    imageUrl: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=900&auto=format&fit=crop',
+    imageUrl: '/IMG_8560.PNG',
     tag: 'Same-Day Masters'
   }
 ];

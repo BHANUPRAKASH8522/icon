@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, Check, Sparkles } from 'lucide-react';
+import { Check, Sparkles } from 'lucide-react';
 import { buildDirectWhatsAppChatUrl } from '../utils/whatsapp';
 
 interface PricingProps {
@@ -171,7 +171,6 @@ export const Pricing: React.FC<PricingProps> = ({ onOpenBooking }) => {
                       }`}
                   >
                     <span>Book</span>
-                    <ArrowUpRight className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
                   </button>
                   <a
                     href={`${buildDirectWhatsAppChatUrl()}&text=Hi%20Icon_Talks!%20I'm%20interested%20in%20the%20${pkg.name}%20Package.`}

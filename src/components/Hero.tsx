@@ -1,5 +1,4 @@
 import React from 'react';
-import { Sparkles, ChevronRight } from 'lucide-react';
 import { SITE_CONFIG } from '../config/site';
 
 interface HeroProps {
@@ -72,9 +71,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
               onClick={onOpenBooking}
               className="ig-gradient hover:opacity-95 text-white font-heading font-black text-[10px] sm:text-xs uppercase tracking-wider px-4 py-2.5 sm:px-6 sm:py-3 flex items-center justify-center gap-1.5 transition-all duration-200 ig-glow active:scale-95 cursor-pointer rounded-md sm:rounded-lg shadow-md"
             >
-              <Sparkles className="w-3.5 h-3.5" />
               <span>Book Your Shoot</span>
-              <ChevronRight className="w-3.5 h-3.5" />
             </button>
           </div>
 

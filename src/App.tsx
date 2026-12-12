@@ -18,7 +18,7 @@ import { PricingPage } from './components/PricingPage';
 import { ContactPage } from './components/ContactPage';
 import { CollabPage } from './components/CollabPage';
 import { PortfolioItem } from './types';
-import { MessageCircle, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import { buildDirectWhatsAppChatUrl } from './utils/whatsapp';
 import { SITE_CONFIG } from './config/site';
 import { LegalModal, LegalTab } from './components/LegalModal';
@@ -385,7 +385,6 @@ export const App: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="flex items-center justify-center gap-2 w-full ig-gradient text-white text-xs sm:text-sm font-bold py-2.5 px-3 rounded-lg sm:rounded-xl mb-2 hover:opacity-95 active:scale-95 transition-all shadow-sm"
             >
-              <MessageCircle className="w-4 h-4 fill-white shrink-0" />
               <span>Chat on WhatsApp</span>
             </a>
 
@@ -398,7 +397,6 @@ export const App: React.FC = () => {
               }}
               className="flex items-center justify-center gap-2 w-full bg-[#1A1817] text-white text-xs sm:text-sm font-bold py-2.5 px-3 rounded-lg sm:rounded-xl hover:bg-black active:scale-95 transition-all cursor-pointer shadow-sm"
             >
-              <span>🎬</span>
               <span>Book Now</span>
             </button>
 

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowUpRight, Sparkles, Handshake } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { SITE_CONFIG } from '../config/site';
 
 interface NavbarProps {
@@ -125,7 +125,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, currentTab = 'hom
                   : 'bg-white text-[#1A1817] hover:bg-[#1A1817] hover:text-white'
               }`}
             >
-              <Handshake className={`w-3.5 h-3.5 ${currentTab === 'collab' ? 'text-white' : 'text-[#E1306C]'}`} />
               Collab With Us
             </button>
 
@@ -134,9 +133,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, currentTab = 'hom
               onClick={() => onOpenBooking()}
               className="ig-gradient hover:opacity-95 text-white font-bold text-xs uppercase tracking-wider px-5 py-2.5 rounded-xl flex items-center gap-1.5 transition-all duration-200 ig-glow hover:scale-102 active:scale-95 cursor-pointer shadow-lg whitespace-nowrap"
             >
-              <Sparkles className="w-3.5 h-3.5" />
               <span>Book Your Shoot</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
             </button>
           </div>
 
@@ -173,7 +170,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, currentTab = 'hom
                 className="text-2xl font-heading font-bold text-[#1A1817] hover:text-[#E1306C] transition-colors py-1 flex items-center justify-between border-b border-[#E8E1D7] cursor-pointer"
               >
                 <span>{link.name}</span>
-                <ArrowUpRight className="w-4 h-4 text-[#6E6862]" />
               </a>
             ))}
           </div>
@@ -187,7 +183,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, currentTab = 'hom
               }}
               className="w-full bg-[#FAF7F2] border border-[#E8E1D7] text-[#1A1817] font-bold text-sm uppercase tracking-wider py-3.5 rounded-xl flex items-center justify-center gap-2 cursor-pointer"
             >
-              <Handshake className="w-4 h-4 text-[#E1306C]" />
               Collab With Us
             </button>
             <button
@@ -197,7 +192,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, currentTab = 'hom
               }}
               className="w-full ig-gradient text-white font-bold text-sm uppercase tracking-wider py-3.5 rounded-xl flex items-center justify-center gap-2 ig-glow active:scale-95"
             >
-              <Sparkles className="w-4 h-4" />
               <span>Book Your Shoot Now</span>
             </button>
             <p className="text-[11px] text-[#6E6862] text-center">

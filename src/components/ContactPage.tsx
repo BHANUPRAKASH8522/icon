@@ -66,7 +66,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onGoToHome, onGoToPric
                 Send your date, venue location, and event vibe directly to our editing crew.
               </p>
               <span className="text-xs font-mono font-bold text-[#1A1817] group-hover:underline">
-                Chat on {SITE_CONFIG.phone} →
+                Chat on {SITE_CONFIG.phone}
               </span>
             </a>
 
@@ -120,10 +120,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onGoToHome, onGoToPric
                     COVERAGE AREA
                   </span>
                   <p className="text-xs font-bold text-[#1A1817]">
-                    {SITE_CONFIG.location} &amp; Across India
-                  </p>
-                  <p className="text-[11px] text-[#6E6862] mt-0.5">
-                    Visakhapatnam (Vizag), Vijayawada, Guntur, Tirupati, Rajahmundry, Kakinada, Nellore, Kurnool, Hyderabad, Warangal &amp; all districts across Andhra Pradesh &amp; Telangana.
+                    {SITE_CONFIG.location}
                   </p>
                 </div>
               </div>
@@ -164,7 +161,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onGoToHome, onGoToPric
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-xs font-mono font-bold uppercase tracking-wider text-[#FCAF45] hover:underline pt-1"
               >
-                Discuss Collaboration →
+                Discuss Collaboration
               </a>
             </div>
 
@@ -180,7 +177,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onGoToHome, onGoToPric
                 onClick={onGoToPricing}
                 className="text-xs font-mono font-bold text-[#E1306C] hover:underline"
               >
-                View Pricing →
+                View Pricing
               </button>
             </div>
 
@@ -256,14 +253,13 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onGoToHome, onGoToPric
                   rel="noopener noreferrer"
                   className="ig-gradient text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md flex items-center gap-1.5 sm:gap-2 ig-glow shadow-xl hover:scale-105 active:scale-95 transition-all cursor-pointer"
                 >
-                  <MessageCircle className="w-3.5 h-3.5 sm:w-5 sm:h-5 fill-white shrink-0" />
                   <span>Chat on WhatsApp</span>
                 </a>
                 <button
                   onClick={onGoToPricing}
                   className="bg-[#1A1817] text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md hover:bg-[#333] hover:scale-105 active:scale-95 transition-all cursor-pointer shadow-md"
                 >
-                  Explore Packages →
+                  Explore Packages
                 </button>
               </div>
             </div>

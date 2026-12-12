@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { MessageCircle, AlertCircle, CheckCircle, ArrowRight } from 'lucide-react';
+import { AlertCircle, CheckCircle } from 'lucide-react';
 import { BookingFormData } from '../types';
 import { buildWhatsAppBookingUrl } from '../utils/whatsapp';
 import { SITE_CONFIG } from '../config/site';
@@ -159,7 +159,6 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             className="inline-flex items-center gap-2 ig-gradient text-white font-heading font-bold text-xs uppercase px-5 py-3 rounded-md ig-glow hover:scale-[1.01] active:scale-[0.99] transition-all"
           >
             <span>Open WhatsApp Chat Now</span>
-            <ArrowRight className="w-3.5 h-3.5" />
           </a>
         </div>
       ) : (
@@ -323,7 +322,6 @@ export const BookingForm: React.FC<BookingFormProps> = ({
               </span>
             ) : (
               <div className="flex items-center justify-center gap-2 text-center max-w-full">
-                <MessageCircle className="w-4 h-4 fill-white shrink-0" />
                 <span className="text-[11px] sm:text-xs uppercase tracking-wider">
                   Submit Enquiry &amp; Connect on WhatsApp
                 </span>

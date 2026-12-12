@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, Check, Sparkles, MessageCircle, HelpCircle, ChevronDown, Plus, Film, Clock, Zap, ShieldCheck } from 'lucide-react';
+import { Check, Sparkles, HelpCircle, ChevronDown, Plus, Film, Clock, Zap, ShieldCheck } from 'lucide-react';
 import { buildDirectWhatsAppChatUrl } from '../utils/whatsapp';
 
 interface PricingPageProps {
@@ -246,7 +246,6 @@ export const PricingPage: React.FC<PricingPageProps> = ({ onGoToHome, onGoToCont
                     }`}
                   >
                     <span>Book</span>
-                    <ArrowRight className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
                   </button>
                   <a
                     href={`${buildDirectWhatsAppChatUrl()}&text=Hi%20Icon_Talks!%20I'm%20interested%20in%20the%20${pkg.name}%20Package.`}
@@ -284,7 +283,7 @@ export const PricingPage: React.FC<PricingPageProps> = ({ onGoToHome, onGoToCont
             onClick={onGoToContact}
             className="shrink-0 bg-[#1A1817] text-white text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-md hover:bg-[#333] transition-colors"
           >
-            Request Custom Quote →
+            Request Custom Quote
           </button>
         </div>
 
@@ -418,7 +417,6 @@ export const PricingPage: React.FC<PricingPageProps> = ({ onGoToHome, onGoToCont
                   onClick={() => onOpenBooking()}
                   className="ig-gradient text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md flex items-center gap-1.5 sm:gap-2 ig-glow shadow-xl hover:scale-105 active:scale-95 transition-all cursor-pointer"
                 >
-                  <Sparkles className="w-3.5 h-3.5 sm:w-5 sm:h-5 shrink-0" />
                   <span>Book Your Shoot</span>
                 </button>
                 <a
@@ -427,7 +425,6 @@ export const PricingPage: React.FC<PricingPageProps> = ({ onGoToHome, onGoToCont
                   rel="noopener noreferrer"
                   className="bg-white border-2 border-[#1A1817] text-[#1A1817] hover:bg-[#1A1817] hover:text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md flex items-center gap-1.5 sm:gap-2 hover:scale-105 active:scale-95 transition-all cursor-pointer shadow-md"
                 >
-                  <MessageCircle className="w-3.5 h-3.5 sm:w-5 sm:h-5 shrink-0" />
                   <span>Chat on WhatsApp</span>
                 </a>
               </div>

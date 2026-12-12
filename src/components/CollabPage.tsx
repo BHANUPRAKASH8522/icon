@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Smartphone, Video, Scissors, FolderGit2, Mail, Check, Copy, CheckCircle2, ArrowRight, MessageCircle } from 'lucide-react';
+import { Smartphone, Video, Scissors, FolderGit2, CheckCircle2 } from 'lucide-react';
 import { SITE_CONFIG } from '../config/site';
 import { buildDirectWhatsAppChatUrl } from '../utils/whatsapp';
 
@@ -223,16 +223,13 @@ Looking forward to hearing from you!
                   href={mailtoUrl}
                   className="ig-gradient text-white text-xs font-black uppercase tracking-wider px-6 py-3.5 rounded-md flex items-center gap-2 ig-glow shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer"
                 >
-                  <Mail className="w-4 h-4" />
                   <span>Open Mail to Apply</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
                 </a>
 
                 <button
                   onClick={handleCopyEmail}
                   className="bg-white border-2 border-[#1A1817] text-[#1A1817] hover:bg-[#1A1817] hover:text-white text-xs font-bold uppercase tracking-wider px-5 py-3.5 rounded-md flex items-center gap-2 transition-all cursor-pointer"
                 >
-                  {copied ? <Check className="w-4 h-4 text-[#25D366]" /> : <Copy className="w-4 h-4" />}
                   <span>{copied ? 'Copied Email!' : 'Copy Email Address'}</span>
                 </button>
               </div>
@@ -323,14 +320,13 @@ Looking forward to hearing from you!
                   href={mailtoUrl}
                   className="ig-gradient text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md flex items-center gap-1.5 sm:gap-2 ig-glow shadow-xl hover:scale-105 active:scale-95 transition-all cursor-pointer"
                 >
-                  <Mail className="w-3.5 h-3.5 sm:w-5 sm:h-5 shrink-0" />
                   <span>Send Mail Now</span>
                 </a>
                 <button
                   onClick={onGoToPricing}
                   className="bg-[#1A1817] text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md hover:bg-[#333] hover:scale-105 active:scale-95 transition-all cursor-pointer shadow-md"
                 >
-                  View Packages →
+                  View Packages
                 </button>
                 <a
                   href={buildDirectWhatsAppChatUrl()}
@@ -338,7 +334,6 @@ Looking forward to hearing from you!
                   rel="noopener noreferrer"
                   className="bg-white border-2 border-[#1A1817] text-[#1A1817] hover:bg-[#1A1817] hover:text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md flex items-center gap-1.5 sm:gap-2 hover:scale-105 active:scale-95 transition-all cursor-pointer shadow-md"
                 >
-                  <MessageCircle className="w-3.5 h-3.5 sm:w-5 sm:h-5 shrink-0" />
                   <span>Chat on WhatsApp</span>
                 </a>
               </div>

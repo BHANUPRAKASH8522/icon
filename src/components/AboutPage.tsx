@@ -1,5 +1,5 @@
 import React from 'react';
-import { Camera, Zap, Film, Smartphone, ArrowRight, MessageCircle, CheckCircle2 } from 'lucide-react';
+import { Camera, Zap, Film, Smartphone, CheckCircle2 } from 'lucide-react';
 import { SITE_CONFIG } from '../config/site';
 import { buildDirectWhatsAppChatUrl } from '../utils/whatsapp';
 
@@ -90,7 +90,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onGoToHome, onGoToPricing,
                 className="ig-gradient text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider px-4 py-2 sm:px-6 sm:py-3 rounded-md flex items-center gap-1.5 sm:gap-2 ig-glow hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer shadow-md"
               >
                 <span>Book Your Reel</span>
-                <ArrowRight className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               </button>
 
               <button
@@ -235,14 +234,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onGoToHome, onGoToPricing,
                   rel="noopener noreferrer"
                   className="ig-gradient text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md flex items-center gap-1.5 sm:gap-2 ig-glow shadow-xl hover:scale-105 active:scale-95 transition-all cursor-pointer"
                 >
-                  <MessageCircle className="w-3.5 h-3.5 sm:w-5 sm:h-5 fill-white shrink-0" />
                   <span>Chat With Us</span>
                 </a>
                 <button
                   onClick={onGoToPricing}
                   className="bg-[#1A1817] text-white text-[10px] sm:text-sm font-black uppercase tracking-wider px-4 sm:px-7 py-2 sm:py-4 rounded-md hover:bg-[#333] hover:scale-105 active:scale-95 transition-all cursor-pointer shadow-md"
                 >
-                  View Packages →
+                  View Packages
                 </button>
               </div>
             </div>
