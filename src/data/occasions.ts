@@ -5,14 +5,14 @@ export const OCCASIONS_DATA: OccasionItem[] = [
     id: 'weddings',
     title: 'Weddings & Engagements',
     subtitle: 'From haldi chaos to emotional pheras, delivered before the reception.',
-    imageUrl: '/IMG_7296.PNG',
+    imageUrl: '/IMG_7296.webp',
     tag: 'Same-Day Reel'
   },
   {
     id: 'birthdays',
     title: 'Birthdays & Milestones',
     subtitle: 'Celebrate without worrying about taking videos. We deliver your birthday reel instantly.',
-    imageUrl: '/IMG_5168.PNG',
+    imageUrl: '/IMG_5168.webp',
     tag: '30-Min Edit'
   },
   {
@@ -33,7 +33,7 @@ export const OCCASIONS_DATA: OccasionItem[] = [
     id: 'pre-wedding',
     title: 'Pre-Wedding & Couple Shoots',
     subtitle: 'Intimate, cinematic storytelling using natural light and creative angles.',
-    imageUrl: '/IMG_6992.PNG',
+    imageUrl: '/IMG_6992.webp',
     tag: 'Cinematic Log'
   },
   {
@@ -54,7 +54,7 @@ export const OCCASIONS_DATA: OccasionItem[] = [
     id: 'anniversaries',
     title: 'Anniversaries & Family Galas',
     subtitle: 'Timeless moments with the people who matter most, delivered on the day.',
-    imageUrl: '/IMG_8560.PNG',
+    imageUrl: '/IMG_8560.webp',
     tag: 'Same-Day Masters'
   }
 ];

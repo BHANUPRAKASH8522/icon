@@ -3,6 +3,7 @@ import { AlertCircle, CheckCircle } from 'lucide-react';
 import { BookingFormData } from '../types';
 import { buildWhatsAppBookingUrl } from '../utils/whatsapp';
 import { SITE_CONFIG } from '../config/site';
+import { supabase } from '../lib/supabase';
 
 // ─── Google Sheets CRM Integration ───────────────────────────────────────────
 const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbyIUidhrdR_Vs-_GmN7RBdBovUM-C39VyVhgY88BYvc_Htrb6TQGy8_SO-K4XPNxHiR/exec';
@@ -19,6 +20,41 @@ async function recordToSheet(data: BookingFormData): Promise<void> {
       mode: 'no-cors',
     });
   } catch (err) {
+    // Silently fail so client's WhatsApp redirect always succeeds
+  }
+}
+
+/** Records booking to Supabase — never blocks the WhatsApp flow */
+async function recordToSupabase(data: BookingFormData): Promise<void> {
+  if (!supabase) return;
+  try {
+    const { error } = await supabase.from('bookings').insert({
+      full_name: data.fullName.trim(),
+      phone_number: data.phoneNumber.trim(),
+      event_type: data.eventType,
+      event_date: data.eventDate,
+      event_location: data.eventLocation.trim(),
+      preferred_service: data.preferredService,
+      message: data.message.trim(),
+      source: 'website_booking_form',
+    });
+    if (error) {
+      console.error('Supabase booking insert error:', error.message);
+    }
+  } catch (err) {
+    console.error('Supabase booking request failed:', err);
+  }
+}
+
+/** Sends booking notification email via serverless endpoint — never blocks WhatsApp */
+async function recordToEmail(data: BookingFormData): Promise<void> {
+  try {
+    await fetch('/api/send-booking-email', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+    });
+  } catch {
     // Silently fail so client's WhatsApp redirect always succeeds
   }
 }
@@ -100,10 +136,14 @@ export const BookingForm: React.FC<BookingFormProps> = ({
 
     setIsSubmitting(true);
 
-    // 1. Await Google Sheet recording to guarantee network packet is sent
+    // 1. Await Google Sheet, Supabase, and email notification in parallel without blocking WhatsApp
     try {
       await Promise.race([
-        recordToSheet(formData),
+        Promise.allSettled([
+          recordToSheet(formData),
+          recordToSupabase(formData),
+          recordToEmail(formData),
+        ]),
         new Promise((resolve) => setTimeout(resolve, 1500))
       ]);
     } catch {

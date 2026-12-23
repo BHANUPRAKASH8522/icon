@@ -433,7 +433,7 @@ export const PricingPage: React.FC<PricingPageProps> = ({ onGoToHome, onGoToCont
             {/* Right Side: Smiling Man Pointing Left Sticker — (desktop only) */}
             <div className="hidden lg:flex lg:col-span-5 items-end justify-center lg:justify-end relative">
               <img
-                src="/Smiling Man Pointing Left.png"
+                src="/Smiling Man Pointing Left.webp"
                 alt="Icon Talks Ambassador Pointing to Booking"
                 className="w-auto h-[340px] sm:h-[400px] lg:h-[460px] max-h-none object-contain object-bottom filter drop-shadow-[0_22px_40px_rgba(26,24,23,0.28)] select-none pointer-events-none -mt-20 sm:-mt-28 lg:-mt-32 -mb-2.5 sm:-mb-3.5 relative z-20"
               />

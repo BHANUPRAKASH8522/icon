@@ -193,7 +193,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
               title="Tekloria — Software & Design Studio"
             >
               <img
-                src="/tekloria-logo.png"
+                src="/tekloria-logo.webp"
                 alt="Tekloria"
                 className="h-4 sm:h-5 w-auto object-contain"
               />

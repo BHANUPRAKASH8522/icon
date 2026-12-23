@@ -33,7 +33,7 @@ export const CTA: React.FC<CTAProps> = () => {
 
             {/* Double-Pointing Brand Ambassador Cutout — Proportionally fitted to match the exact form height */}
             <img
-              src="/Double-Pointing Brand Ambassador Cutout.png"
+              src="/Double-Pointing Brand Ambassador Cutout.webp"
               alt="Icon_Talks Brand Ambassador Pointing to Booking Form"
               className="w-full h-auto max-h-[540px] sm:max-h-[580px] lg:max-h-[600px] object-contain object-bottom filter drop-shadow-[0_16px_30px_rgba(26,24,23,0.2)] drop-shadow-[0_6px_12px_rgba(225,48,108,0.15)] relative z-10 select-none pointer-events-none scale-110 sm:scale-115 lg:scale-115 origin-bottom transform translate-y-1"
             />

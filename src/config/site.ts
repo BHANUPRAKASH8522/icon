@@ -6,9 +6,9 @@ export const SITE_CONFIG = {
   description: "Icon_Talks is a mobile-first videography and instant editing studio creating cinematic memories for every occasion. We shoot on smartphones, edit with cinematic precision, and deliver while the excitement is still alive.",
   
   // Brand Assets
-  logoUrl: "/logo.png",
-  logoOriginalUrl: "/IMG_0398.PNG",
-  heroPortraitUrl: "/Modern Reels Creator Banner.png",
+  logoUrl: "/logo.webp",
+  logoOriginalUrl: "/IMG_0398.webp",
+  heroPortraitUrl: "/Modern Reels Creator Banner.webp",
 
   // Official Instagram Palette
   colors: {
@@ -38,7 +38,7 @@ export const SITE_CONFIG = {
     subtitle: "From spontaneous celebrations to unforgettable milestones, we turn your moments into cinematic memories.",
     duration: "1:45",
     videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-party-crowd-enjoying-a-nightclub-dj-show-43405-large.mp4",
-    posterUrl: "/Icon Talks_ Creative Studio Portrait.png"
+    posterUrl: "/Icon Talks_ Creative Studio Portrait.webp"
   },
 
   stats: [

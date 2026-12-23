@@ -342,7 +342,7 @@ Looking forward to hearing from you!
             {/* Right Side: Smiling Man Pointing Left Sticker — (desktop only) */}
             <div className="hidden lg:flex lg:col-span-5 items-end justify-center lg:justify-end relative">
               <img
-                src="/Smiling Man Pointing Left.png"
+                src="/Smiling Man Pointing Left.webp"
                 alt="Icon Talks Ambassador Pointing to CTA"
                 className="w-auto h-[320px] sm:h-[380px] lg:h-[440px] max-h-none object-contain object-bottom filter drop-shadow-[0_20px_35px_rgba(26,24,23,0.25)] select-none pointer-events-none -mt-24 sm:-mt-32 lg:-mt-36 -mb-2.5 sm:-mb-3.5 relative z-20"
               />

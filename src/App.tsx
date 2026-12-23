@@ -408,7 +408,7 @@ export const App: React.FC = () => {
         {/* Creator Mascot Cutout */}
         <div className="relative">
           <img
-            src="/Vlogging Creator Sticker Cutout.png"
+            src="/Vlogging Creator Sticker Cutout.webp"
             alt="Icon Talks Creator"
             className="w-24 sm:w-32 md:w-40 lg:w-48 h-auto object-contain drop-shadow-[0_8px_24px_rgba(26,24,23,0.22)] transition-transform duration-300 group-hover:scale-105 active:scale-95"
           />

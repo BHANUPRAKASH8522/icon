@@ -28,7 +28,7 @@ export const InstantEditing: React.FC = () => {
       {/* Winking Mascot Sticker — Right, bottom touches top of cards (desktop only) */}
       <div className="hidden sm:flex absolute top-0 right-0 h-[38%] pointer-events-none select-none z-20 items-end overflow-hidden">
         <img
-          src="/Winking Thumbs-Up Mascot Sticker.png"
+          src="/Winking Thumbs-Up Mascot Sticker.webp"
           alt="Icon Talks Mascot"
           className="h-full w-auto object-contain object-bottom scale-x-[-1] drop-shadow-[0_8px_32px_rgba(26,24,23,0.18)]"
           style={{ maxWidth: '240px' }}
